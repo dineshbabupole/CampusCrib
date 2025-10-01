@@ -12,9 +12,7 @@ export default function Home() {
 
   useEffect(() => {
     axios
-      .get("/hostel/getAll", {
-        headers: { Authorization: `Bearer ${token}` },
-      })
+      .get("/hostel/getAll")
       .then((res) => setHostels(res.data))
       .catch((err) => console.error("Error fetching hostels:", err));
   }, []);
