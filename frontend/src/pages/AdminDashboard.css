@@ -1,0 +1,92 @@
+/* AdminDashboard.css */
+
+.admin-dashboard {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.admin-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+/* Status Tabs */
+.status-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.status-tabs button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e5e7eb; /* light gray */
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.status-tabs button.active {
+  background-color: #2563eb; /* blue */
+  color: white;
+}
+
+.status-tabs button:hover {
+  background-color: #93c5fd; /* light blue hover */
+}
+
+/* Hostel Table */
+.hostel-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.hostel-table th,
+.hostel-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.hostel-table th {
+  background-color: #f3f4f6; /* gray-100 */
+}
+
+.hostel-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Action Buttons */
+.action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.05);
+}
+
+.approve-btn {
+  background-color: #16a34a; /* green */
+  color: white;
+  margin-right: 8px;
+}
+
+.approve-btn:hover {
+  background-color: #22c55e;
+}
+
+.reject-btn {
+  background-color: #dc2626; /* red */
+  color: white;
+}
+
+.reject-btn:hover {
+  background-color: #ef4444;
+}

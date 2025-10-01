@@ -1,0 +1,145 @@
+/* ================= NAVBAR ================= */
+.dashboard-navbar {
+  background: #131921; /* Amazon black */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.nav-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff9900; /* Amazon orange */
+  cursor: pointer;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-user {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.logout-btn {
+  background: #ff9900;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: black;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #e68a00;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: #f2f2f2;
+  padding: 20px;
+}
+
+.dashboard-card {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px); /* Amazon card lift */
+}
+
+/* Text styles */
+.owner-welcome {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.owner-welcome span {
+  color: #007185; /* Amazon teal */
+}
+
+.owner-subtext {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Button group */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Common button styles */
+.dashboard-btn {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Primary (Amazon yellow) */
+.dashboard-btn.primary {
+  background: #ffd814;
+  color: #111;
+}
+
+.dashboard-btn.primary:hover {
+  background: #f7ca00;
+}
+
+/* Secondary (Amazon outline) */
+.dashboard-btn.secondary {
+  background: #fff;
+  color: #007185;
+  border: 1px solid #007185;
+}
+
+.dashboard-btn.secondary:hover {
+  background: #f0f8f8;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .dashboard-card {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  .nav-logo {
+    font-size: 18px;
+  }
+
+  .nav-user {
+    font-size: 14px;
+  }
+
+  .logout-btn {
+    padding: 5px 10px;
+    font-size: 14px;
+  }
+}
